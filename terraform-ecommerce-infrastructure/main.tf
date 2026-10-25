@@ -13,4 +13,9 @@ provider "aws" {
 
 resource "aws_s3_bucket" "product_assests1" {
   bucket = "ecommerce-dev-product-assests-kumara"
-}
+
+  tags = {
+    Enviornment = "dev"
+    Purpose     = "product=assests"
+  }
+} 
