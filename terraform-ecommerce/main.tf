@@ -12,6 +12,10 @@ provider "aws" {
 }
 
 resource "aws_s3_bucket" "product_asests" {
-  bucket = "ecommerce-dev-product-assets-kumarav"
-}
+  bucket = "ecommerce-dev-product-assets-kumarav100"
 
+  tags = {
+    Environment = "dev"
+    Purpose     = "productassestds"
+  }
+}
